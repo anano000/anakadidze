@@ -1,0 +1,36 @@
+body{
+font-family: Arial;
+background: linear-gradient(to right, #74ebd5, #9face6);
+padding:40px;
+}
+
+h1{
+text-align:center;
+}
+
+form{
+background:white;
+padding:20px;
+border-radius:10px;
+max-width:400px;
+margin:auto;
+box-shadow:0 0 10px gray;
+}
+
+input,select,textarea{
+width:100%;
+padding:8px;
+margin-top:5px;
+}
+
+button{
+background:#4a6cf7;
+color:white;
+border:none;
+padding:10px;
+border-radius:6px;
+}
+
+button:hover{
+transform:scale(1.05);
+}
